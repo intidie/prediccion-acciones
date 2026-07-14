@@ -65,7 +65,7 @@ st.markdown(
 )
 
 st.title("Prediccion de Acciones con LSTM")
-st.caption("Red neuronal recurrente entrenada sobre datos historicos reales de Yahoo Finance.")
+st.caption("Red neuronal recurrente entrenada sobre datos historicos reales de Yahoo Finance. dev by Inti Olaya. No constituye asesoria financiera.")
 
 # --------------------------------------------------------------------------
 # Sidebar: parametros de entrada
